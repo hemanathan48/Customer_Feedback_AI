@@ -1,0 +1,22 @@
+[
+    {
+        "customer_name": "sham",
+        "feedback": "the project is excellent",
+        "sentiment": "Positive"
+    },
+    {
+        "customer_name": "sham",
+        "feedback": "the product is excellent",
+        "sentiment": "Positive"
+    },
+    {
+        "customer_name": "sham",
+        "feedback": "the product is excellent",
+        "sentiment": "Positive"
+    },
+    {
+        "customer_name": "priya",
+        "feedback": "the product is very bad",
+        "sentiment": "Negative"
+    }
+]

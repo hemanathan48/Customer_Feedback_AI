@@ -1,0 +1,9 @@
+services:
+  customer-feedback-api:
+    build: .
+    container_name: customer-feedback-ai
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
